@@ -621,7 +621,7 @@ h3 {
 
 <button class="music-control" id="musicBtn" aria-label="Toggle music">♫</button>
 <audio id="music" loop>
-    <source src="assets/love-song.mp3" type="audio/mpeg">
+    <source src="love-song.mp3" type="audio/mpeg">
 </audio>
 
 <!-- PAGE 1: INTRO -->
@@ -979,7 +979,7 @@ document.addEventListener("DOMContentLoaded", () => {
                 musicBtn.textContent = "♫";
             } catch (error) {
                 showModal("🎵", "Music unavailable",
-                    "Add your music file to assets/love-song.mp3 to enable the music.");
+                    "Add your music file to love-song.mp3 to enable the music.");
             }
         } else {
             music.pause();
